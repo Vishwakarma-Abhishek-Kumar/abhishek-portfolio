@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Abhishek Kumar — Frontend Developer</title>
+    <meta
+      name="description"
+      content="Abhishek Kumar is a frontend developer building responsive, scalable web experiences with React.js, Next.js and TypeScript. Step into the developer universe."
+    />
+    <meta name="theme-color" content="#f6f4ee" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      // Apply the theme and comic style before first paint, so nobody sees a flash of the wrong look.
+      // Light is the default; dark only when the visitor picked it before.
+      var root = document.documentElement
+      var light = true
+      var comic = false
+      try {
+        light = localStorage.getItem('theme') !== 'dark'
+        comic = localStorage.getItem('comic') === '1'
+      } catch (e) {}
+      root.dataset.theme = light ? 'light' : 'dark'
+      root.style.colorScheme = light ? 'light' : 'dark'
+      if (comic) root.setAttribute('data-comic', '')
+      document
+        .querySelector('meta[name="theme-color"]')
+        .setAttribute('content', comic ? (light ? '#f4ead2' : '#0c1230') : light ? '#f6f4ee' : '#04030a')
+    </script>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Abhishek Kumar — The Developer Universe" />
+    <meta
+      property="og:description"
+      content="Frontend developer. React.js · Next.js · Creative coding. Building digital experiences beyond imagination."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@300..600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Syne:wght@500..800&family=Bangers&display=swap"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="padding:2rem;font-family:system-ui;color:#eceaf6;background:#04030a;min-height:100vh">
+        <h1>Abhishek Kumar — Frontend Developer</h1>
+        <p>React.js · Next.js · TypeScript. This portfolio needs JavaScript for its 3D universe.</p>
+        <p>Email: <a style="color:#2de2f0" href="mailto:abhi2k5u@gmail.com">abhi2k5u@gmail.com</a></p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
