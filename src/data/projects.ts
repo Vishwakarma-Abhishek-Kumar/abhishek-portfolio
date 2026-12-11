@@ -156,7 +156,7 @@ export const projects: Project[] = [
       'Lock-screen playback controls through the MediaSession API',
       'Live listener counter on Cloudflare Workers KV',
     ],
-    links: { live: 'https://dhun.dhun-vibe.workers.dev/' },
+    links: { live: 'https://dhun.abh-is-hek.workers.dev/' },
   },
 ]
 
